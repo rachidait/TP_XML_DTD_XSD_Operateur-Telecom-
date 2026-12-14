@@ -1,0 +1,19 @@
+<!ELEMENT operateur (client+)>
+<!ELEMENT client (abonnement+)>
+<!ATTLIST client
+  code CDATA #REQUIRED
+  nom CDATA #REQUIRED
+>
+<!ELEMENT abonnement (facture+)>
+<!ATTLIST abonnement
+  num CDATA #REQUIRED
+  type (GSM|FIXE) #REQUIRED
+  dateAb CDATA #REQUIRED
+>
+<!ELEMENT facture EMPTY>
+<!ATTLIST facture
+  numFact CDATA #REQUIRED
+  dateFact CDATA #REQUIRED
+  montant CDATA #REQUIRED
+  reglee (oui|non) #REQUIRED
+>
