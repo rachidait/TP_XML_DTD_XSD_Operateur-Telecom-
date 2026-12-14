@@ -1,0 +1,4 @@
+operateur
+└── client [code, nom] +
+    └── abonnement [num, type, dateAb] +
+        └── facture [numFact, dateFact, montant, reglee] +
